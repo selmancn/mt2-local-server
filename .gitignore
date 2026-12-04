@@ -1,7 +1,0 @@
-.env
-.env.*
-!.env.example
-/.local/
-/m2dev-server/share/bin/*.exe
-/m2dev-server/share/locale/english/quest/qc.exe
-__pycache__/
